@@ -1,0 +1,89 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+    font-family: 'Railway',sans-serif;
+    color:#333;
+    margin: 0;
+    padding: 0;
+    height: 610px;
+    background-image: url("../images/banner-bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-sizing: border-box;
+}
+
+.header{
+    background-color: rgba(0,0, 0, 0.5);
+    /* semi-transport black background: ; */
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+.nav{
+    background-color: rgba(0,0, 0, 0.7);
+    padding: 10px;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+.nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav ul li{
+    display: inline;
+    margin-right: 10px;
+}
+
+.nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+.nav ul li a :hover{
+    background-color: #444;
+}
+
+.main{
+    width: 80%;
+    margin: 15px auto;
+    background-color: rgba(225,225, 225, 0.9);
+    padding: 15px 50px;
+    box-shadow: 0 0 10px rgba(0,0, 0, 0.1);
+}
+.main img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+    width: 250px;
+    border-radius: 50px;
+    box-shadow: 3px 3px 3px 3px black;
+}
+
+.main h2{
+    text-align: center;
+    color: #4e4c4cd2;
+}
+
+.main p{
+    text-align: left;
+    color: #4e4c4cd2;
+}
+
+.footer{
+    background-color: rgba(0,0, 0, 0.5);
+    color: #fff;
+    padding: 5px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
